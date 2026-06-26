@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Welcome To TAP Academy</title>
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        overflow: hidden;
+        font-family: Arial, sans-serif;
+        background: linear-gradient(
+          135deg,
+          #ff512f,
+          #dd2476,
+          #ffcc00,
+          #00dbde,
+          #8e2de2
+        );
+        background-size: 400% 400%;
+        animation: bgmove 8s ease infinite;
+      }
+
+      @keyframes bgmove {
+        0% {
+          background-position: 0% 50%;
+        }
+        50% {
+          background-position: 100% 50%;
+        }
+        100% {
+          background-position: 0% 50%;
+        }
+      }
+
+      /* Floating Bubbles */
+
+      .bubble {
+        position: absolute;
+        border-radius: 50%;
+        background: rgba(255, 255, 255, 0.25);
+        animation: float 12s linear infinite;
+      }
+
+      .b1 {
+        width: 80px;
+        height: 80px;
+        left: 10%;
+      }
+
+      .b2 {
+        width: 120px;
+        height: 120px;
+        left: 30%;
+        animation-duration: 15s;
+      }
+
+      .b3 {
+        width: 60px;
+        height: 60px;
+        left: 50%;
+        animation-duration: 10s;
+      }
+
+      .b4 {
+        width: 100px;
+        height: 100px;
+        left: 70%;
+        animation-duration: 18s;
+      }
+
+      .b5 {
+        width: 140px;
+        height: 140px;
+        left: 85%;
+        animation-duration: 14s;
+      }
+
+      @keyframes float {
+        from {
+          transform: translateY(100vh);
+        }
+
+        to {
+          transform: translateY(-120vh);
+        }
+      }
+
+      /* Stars */
+
+      .star {
+        position: absolute;
+        font-size: 40px;
+        animation: twinkle 2s infinite alternate;
+      }
+
+      .s1 {
+        top: 10%;
+        left: 10%;
+      }
+
+      .s2 {
+        top: 15%;
+        right: 15%;
+      }
+
+      .s3 {
+        bottom: 15%;
+        left: 20%;
+      }
+
+      .s4 {
+        bottom: 20%;
+        right: 20%;
+      }
+
+      .s5 {
+        top: 50%;
+        right: 10%;
+      }
+
+      @keyframes twinkle {
+        from {
+          transform: scale(1);
+          opacity: 0.5;
+        }
+
+        to {
+          transform: scale(1.5);
+          opacity: 1;
+        }
+      }
+
+      /* Fireworks */
+
+      .firework {
+        position: absolute;
+        width: 15px;
+        height: 15px;
+        border-radius: 50%;
+        animation: blast 2.5s infinite;
+      }
+
+      .f1 {
+        top: 20%;
+        left: 20%;
+        background: yellow;
+      }
+
+      .f2 {
+        top: 25%;
+        right: 20%;
+        background: cyan;
+        animation-delay: 0.8s;
+      }
+
+      .f3 {
+        bottom: 20%;
+        left: 50%;
+        background: lime;
+        animation-delay: 1.6s;
+      }
+
+      @keyframes blast {
+        0% {
+          transform: scale(0);
+          opacity: 1;
+        }
+
+        100% {
+          transform: scale(18);
+          opacity: 0;
+          box-shadow:
+            120px 0 red,
+            -120px 0 yellow,
+            0 120px cyan,
+            0 -120px lime,
+            90px 90px orange,
+            -90px -90px white,
+            90px -90px pink,
+            -90px 90px gold;
+        }
+      }
+
+      /* Welcome Card */
+
+      .card {
+        text-align: center;
+        color: white;
+        z-index: 10;
+        padding: 30px;
+      }
+
+      .card h1 {
+        font-size: 90px;
+        font-weight: bold;
+        text-shadow:
+          0 0 10px white,
+          0 0 20px white,
+          0 0 40px yellow,
+          0 0 60px orange;
+        animation: zoom 2s infinite alternate;
+      }
+
+      .card h2 {
+        font-size: 55px;
+        color: #ffff00;
+        margin-top: 20px;
+        text-shadow:
+          0 0 10px white,
+          0 0 20px yellow;
+      }
+
+      .card p {
+        margin-top: 25px;
+        font-size: 30px;
+        font-weight: bold;
+        color: white;
+      }
+
+      @keyframes zoom {
+        from {
+          transform: scale(1);
+        }
+
+        to {
+          transform: scale(1.1);
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- Floating Bubbles -->
+    <div class="bubble b1"></div>
+    <div class="bubble b2"></div>
+    <div class="bubble b3"></div>
+    <div class="bubble b4"></div>
+    <div class="bubble b5"></div>
+
+    <!-- Twinkling Stars -->
+    <div class="star s1">⭐</div>
+    <div class="star s2">✨</div>
+    <div class="star s3">🌟</div>
+    <div class="star s4">⭐</div>
+    <div class="star s5">✨</div>
+
+    <!-- Fireworks -->
+    <div class="firework f1"></div>
+    <div class="firework f2"></div>
+    <div class="firework f3"></div>
+
+    <!-- Welcome Content -->
+    <div class="card">
+      <h1>🎉 Welcome To TAP Academy 🎉</h1>
+      <h2>🚀 Namma TAP Academy 🚀</h2>
+      <p>Registration Submitted Successfully ✔️</p>
+    </div>
+  </body>
+</html>
